@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:161B33,100:1F2A44&height=180&section=header&text=Vishwa%20Pujara&fontSize=48&fontColor=E6EDF3&fontAlignY=42&desc=Software%20Engineer%20%C2%B7%20AI%2FML%20%C2%B7%20Northeastern%20MS%20CS&descAlignY=68&descSize=17&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=SWE+Co-op+%40+Pathways+to+Parenthood+(HIPAA+health-tech);LLM+pipelines+on+AWS+Bedrock+%2B+Terraform;Fine-tuning%2C+RAG%2C+evals+%26+MLOps;Building+AI+systems+that+can+be+trusted" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=SWE+Co-op+%40+Pathways+to+Parenthood;HIPAA+Health-Tech+%C2%B7+LLMs+on+AWS+Bedrock;Fine-tuning%2C+RAG%2C+Evals+%26+MLOps;Building+AI+systems+that+can+be+trusted" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vishwa--pujara-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishwa-pujara)
 [![Email](https://img.shields.io/badge/Email-vishwapujara.08@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishwapujara.08@gmail.com)
