@@ -74,10 +74,6 @@ I care about the boring parts that make AI trustworthy: validation, human review
 
 ### 🛠 Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,nodejs,express,react,nextjs,postgres,redis,pytorch,tensorflow,sklearn,fastapi,spring,aws,azure,gcp,terraform,docker,githubactions,linux"/>
-</p>
-
 **Languages**
 <br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -117,6 +113,7 @@ I care about the boring parts that make AI trustworthy: validation, human review
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
